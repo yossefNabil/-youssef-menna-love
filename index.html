@@ -1,124 +1,284 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#6b173d">
-<title>حكايتنا.. من أول يوم لحد النهارده ❤️</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حكايتنا | يوسف ❤️ منة</title>
+
 <style>
-:root{--wine:#6b173d;--pink:#f8dce8;--cream:#fff9fb}
 *{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8fb,#fbe7ef);color:#4a1830}
-header{text-align:center;padding:42px 18px 25px;background:linear-gradient(135deg,#5b1537,#a43d69);color:white}
-h1{font-size:clamp(25px,6vw,40px);margin:0 0 12px}
-header p{margin:0;font-size:15px;opacity:.95}
-main{max-width:1050px;margin:auto;padding:24px 14px 50px}
-.note{text-align:center;margin:0 auto 22px;line-height:1.9;color:#7a3856}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.photo{border:0;padding:0;background:white;border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #69234420;cursor:pointer;text-align:center;color:#6b173d}
-.photo img{display:block;width:100%;height:230px;object-fit:cover}
-.photo span{display:block;padding:12px 8px;font-size:14px}
-.photo:active{transform:scale(.98)}
-footer{text-align:center;padding:24px;color:#8a4563}
-.viewer{display:none;position:fixed;inset:0;background:#160811ed;z-index:5;align-items:center;justify-content:center;padding:18px}
-.viewer.open{display:flex}
-.viewer img{max-width:100%;max-height:82vh;object-fit:contain;border-radius:12px}
-.close{position:absolute;top:16px;left:18px;border:0;border-radius:50%;width:42px;height:42px;font-size:25px;background:white;color:#5b1537;cursor:pointer}
-@media(min-width:650px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.photo img{height:290px}}
+
+body{
+margin:0;
+font-family:Tahoma,Arial,sans-serif;
+background:linear-gradient(135deg,#fff0f5,#ffe0eb,#fff5f7);
+color:#69364c;
+text-align:center;
+overflow-x:hidden;
+}
+
+main{
+max-width:650px;
+margin:auto;
+padding:25px 18px;
+}
+
+.heart{
+font-size:65px;
+margin-top:20px;
+        }
+
+@keyframes beat{
+50%{transform:scale(1.08)}
+}
+
+h1{
+color:#d6336c;
+font-size:36px;
+margin:15px 0;
+}
+
+.subtitle{
+font-size:18px;
+line-height:2;
+}
+
+.card{
+background:#ffffffd9;
+border-radius:25px;
+padding:25px 15px;
+margin:22px 0;
+box-shadow:0 8px 25px #d6336c20;
+border:1px solid #ffd0df;
+}
+
+h2{
+color:#d6336c;
+}
+
+.counter{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+margin-top:20px;
+}
+
+.box{
+background:#fff0f5;
+padding:18px 5px;
+border-radius:18px;
+}
+
+.number{
+font-size:35px;
+font-weight:bold;
+color:#d6336c;
+}
+
+.label{
+font-size:15px;
+margin-top:8px;
+}
+
+.message{
+font-size:19px;
+line-height:2.2;
+}
+
+footer{
+padding:25px;
+font-size:14px;
+color:#b45b7e;
+}
+
+.floating{
+position:fixed;
+bottom:-30px;
+font-size:22px;
+animation:float 7s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
 </style>
 </head>
+
 <body>
-<header>
-  <h1>حكايتنا.. من أول يوم لحد النهارده ❤️</h1>
-  <p>يوسف & منة — كل صورة حكاية، وكل ذكرى ليها مكانها</p>
-</header>
+        <div id="welcome" style="
+position:fixed;
+inset:0;
+z-index:9999;
+background:linear-gradient(135deg,#ffe0eb,#fff5f7);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+">
+
+<div style="font-size:65px;">🌹❤️🌹</div>
+
+<h1 style="color:#d6336c;">
+        عندي ليكي مفاجأة ي وردتييي❣️🌹
+</h1>
+
+<p style="color:#9c4666;font-size:19px;">
+في حكاية صغيرة نفسي أحكيلك عنها...
+حكايتنا إحنا الاتنين ❤️
+</p>
+
+<button onclick="document.getElementById('welcome').remove()"
+style="
+background:#d6336c;
+color:white;
+border:0;
+padding:16px 30px;
+border-radius:30px;
+font-size:19px;
+margin-top:20px;
+">
+افتحي المفاجأة ❤️
+</button>
+
+        </div>
+
 <main>
-  <p class="note">من أقدم الذكريات للأحدث.. ولسه أجمل الحكايات جاية 🌹</p>
-  <section class="gallery">
+        <img src="IMG-20261114-WA0496.jpg" alt="يوسف ومنة" style="width:100%; max-width:350px; border-radius:25px; margin:15px auto; display:block; box-shadow:0 5px 20px #ad3e6d55;">
+<div class="heart">🫂💎</div>
 
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-01.jpg" alt="أول ذكرى" loading="lazy">
-        <span>أول ذكرى</span>
-      </button>
+<h1>يوسف & منة</h1>
 
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-02.jpg" alt="ضحكة وذكرى" loading="lazy">
-        <span>ضحكة وذكرى</span>
-      </button>
+<p class="subtitle">
+من يوم 11 نوفمبر 2024 بدأت أجمل حكاية في حياتي.
+<br>
+حكاية اسمها إحنا الاتنين ❤️
+</p>
 
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-03.jpg" alt="تفصيلة صغيرة باسمينا" loading="lazy">
-        <span>تفصيلة صغيرة باسمينا</span>
-      </button>
+<div class="card">
+<h2>💕 عداد حبنا 💕</h2>
 
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-04.jpg" alt="لحظة من حكايتنا" loading="lazy">
-        <span>لحظة من حكايتنا</span>
-      </button>
+<p>بقالنا مع بعض من يوم 11/11/2024</p>
 
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-05.jpg" alt="قرب وحنية" loading="lazy">
-        <span>قرب وحنية</span>
-      </button>
+<div class="counter">
 
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-06.jpg" alt="مغامراتنا" loading="lazy">
-        <span>مغامراتنا</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-07.jpg" alt="لحظة قريبة" loading="lazy">
-        <span>لحظة قريبة</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-08.jpg" alt="عيد ميلاد بطعم الحب" loading="lazy">
-        <span>عيد ميلاد بطعم الحب</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-09.jpg" alt="صورة سوا" loading="lazy">
-        <span>صورة سوا</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-10.jpg" alt="يوم جميل" loading="lazy">
-        <span>يوم جميل</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-11.jpg" alt="ضحكنا ومقالبنا" loading="lazy">
-        <span>ضحكنا ومقالبنا</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-12.jpg" alt="أحنّ التفاصيل" loading="lazy">
-        <span>أحنّ التفاصيل</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-13.jpg" alt="اسمينا في تفصيلة واحدة" loading="lazy">
-        <span>اسمينا في تفصيلة واحدة</span>
-      </button>
-
-      <button class="photo" type="button" onclick="showPhoto(this)" aria-label="تكبير الصورة">
-        <img src="images/memory-14.jpg" alt="حاجات صغيرة بتفكرنا ببعض" loading="lazy">
-        <span>حاجات صغيرة بتفكرنا ببعض</span>
-      </button>
-  </section>
-</main>
-<footer>بحبك يا منة ❤️ — يوسف</footer>
-<div class="viewer" id="viewer" onclick="if(event.target===this) closePhoto()">
-  <button class="close" onclick="closePhoto()" aria-label="إغلاق">×</button>
-  <img id="largePhoto" alt="صورة مكبرة">
+<div class="box">
+<div class="number" id="days">0</div>
+<div class="label">يوم 📆</div>
 </div>
+
+<div class="box">
+<div class="number" id="hours">0</div>
+<div class="label">ساعة 🕜</div>
+</div>
+
+<div class="box">
+<div class="number" id="minutes">0</div>
+<div class="label">دقيقة ⏳</div>
+</div>
+
+<div class="box">
+<div class="number" id="seconds">0</div>
+<div class="label">ثانية 🫂</div>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h2>💌 رسالة من يوسف لمنة</h2>
+
+<div class="message">
+منة، ❤️
+
+<br>
+
+يمكن الكلام مش هيقدر يوصف مكانتك عندي،
+بس أنا عايزك تعرفي إن وجودك في حياتي
+اجمل حاجه حصلتلي.
+
+<br>
+
+كل يوم بيعدي بحبك أكتر من اليوم اللي قبله،
+ونفسي نفضل سوا ونعيش أحلى حكاية.
+
+<br>
+
+انتِ مش مجرد حبيب 
+ إنتِ نبض قلبي وكل ما املك.👑🧕🏻
+
+<br>
+        
+بحبك ي وردتي🌺🫂🦩
+
+<br>
+
+للأبد... أنا وإنتِ.
+</div>
+</div>
+
+<div class="card">
+<h2>♾️ وعد مني ليكي</h2>
+<p class="message">
+مهما الأيام عدت، ومهما الدنيا اتغيرت،
+هتفضلي ليكي مكانة خاصة في قلبي.
+<br>
+بمناسبة دخولنا علي السنه الجديده حابب اقولك كل سنه وانتي معايا في احزاني وافراحي ووقعتي وشدتي ربنا يديمنا لبعض ي شريكه حياتي🦩💍🫂
+</p>
+</div>
+
+<footer>
+صُنع بكل الحب ❤️
+<br>
+يوسف & منة
+<br>
+11 / 11 / 2024
+</footer>
+
+</main>
+
 <script>
-function showPhoto(button){
-  document.getElementById('largePhoto').src=button.querySelector('img').src;
-  document.getElementById('viewer').classList.add('open');
+function updateCounter(){
+
+const start = new Date(2024,10,11,0,0,0);
+const now = new Date();
+
+let diff = now - start;
+
+if(diff < 0) diff = 0;
+
+const seconds = Math.floor(diff/1000);
+
+document.getElementById("days").textContent =
+Math.floor(seconds/86400);
+
+document.getElementById("hours").textContent =
+Math.floor((seconds%86400)/3600);
+
+document.getElementById("minutes").textContent =
+Math.floor((seconds%3600)/60);
+
+document.getElementById("seconds").textContent =
+seconds%60;
 }
-function closePhoto(){document.getElementById('viewer').classList.remove('open')}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+
+updateCounter();
+setInterval(updateCounter,1000);
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.className="floating";
+heart.textContent=["🏡","❣️","💗","🌸"][Math.floor(Math.random()*4)];
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),10000);
+}
+
+setInterval(createHeart,700);
 </script>
+
 </body>
-</html>
+  </html>
