@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حكايتنا | يوسف ❤️ منة</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial;background:linear-gradient(135deg,#fff0f5,#ffe0eb,#fff5f7);color:#69364c;text-align:center;overflow-x:hidden}
+main{max-width:850px;margin:auto;padding:25px 16px}h1,h2{color:#d6336c}h1{font-size:clamp(28px,6vw,36px)}.subtitle,.message{line-height:2.2;font-size:18px}
+.card{background:#ffffffdf;border:1px solid #ffd0df;border-radius:25px;padding:24px 14px;margin:22px 0;box-shadow:0 8px 25px #d6336c20}
+.heart{font-size:65px;margin-top:20px}.counter{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.box{background:#fff0f5;padding:18px 5px;border-radius:18px}.number{font-size:35px;font-weight:bold;color:#d6336c}
+footer{padding:25px;color:#b45b7e}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pic{border:0;padding:8px;background:#fff0f5;border-radius:18px;color:#9c4666;font:inherit;cursor:pointer}.pic img{width:100%;height:190px;object-fit:cover;border-radius:13px;display:block}.pic span{display:block;padding:10px 2px 3px}
+#viewer{display:none;position:fixed;inset:0;background:#160811ed;z-index:10000;align-items:center;justify-content:center;padding:18px}#viewer.open{display:flex}#viewer img{max-width:96vw;max-height:88vh;object-fit:contain}#viewer button{position:absolute;top:14px;left:18px;border:0;border-radius:50%;width:42px;height:42px;font-size:25px}
+#welcome{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#ffe0eb,#fff5f7);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}#welcome button{background:#d6336c;color:white;border:0;padding:16px 30px;border-radius:30px;font-size:19px}
+@media(min-width:600px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.pic img{height:230px}}
+</style></head><body>
+<div id="welcome"><div style="font-size:65px">🌹❤️🌹</div><h1>عندي ليكي مفاجأة ي وردتييي❣️🌹</h1><p class="subtitle">في حكاية صغيرة نفسي أحكيلك عنها...<br>حكايتنا إحنا الاتنين ❤️</p><button onclick="document.getElementById('welcome').remove()">افتحي المفاجأة ❤️</button></div>
+<main>
+<img src="IMG-20261114-WA0496.jpg" alt="يوسف ومنة" style="width:100%;max-width:350px;border-radius:25px;margin:15px auto;display:block">
+<div class="heart">🫂💎</div><h1>يوسف &amp; منة</h1>
+<p class="subtitle">من يوم 11 نوفمبر 2024 بدأت أجمل حكاية في حياتي.<br>حكاية اسمها إحنا الاتنين ❤️</p>
+<section class="card"><h2>💕 عداد حبنا 💕</h2><p>بقالنا مع بعض من يوم 11/11/2024</p><div class="counter">
+<div class="box"><div class="number" id="days">0</div>يوم 📆</div><div class="box"><div class="number" id="hours">0</div>ساعة 🕜</div>
+<div class="box"><div class="number" id="minutes">0</div>دقيقة ⏳</div><div class="box"><div class="number" id="seconds">0</div>ثانية 🫂</div></div></section>
+<section class="card"><h2>💌 رسالة من يوسف لمنة</h2><div class="message">منة، ❤️<br><br>يمكن الكلام مش هيقدر يوصف مكانتك عندي، بس أنا عايزك تعرفي إن وجودك في حياتي اجمل حاجه حصلتلي.<br><br>كل يوم بيعدي بحبك أكتر من اليوم اللي قبله، ونفسي نفضل سوا ونعيش أحلى حكاية.<br><br>انتِ مش مجرد حبيب إنتِ نبض قلبي وكل ما املك.👑🧕🏻<br><br>بحبك ي وردتي🌺🫂🦩<br><br>للأبد... أنا وإنتِ.</div></section>
+<section class="card"><h2>♾️ وعد مني ليكي</h2><p class="message">مهما الأيام عدت، ومهما الدنيا اتغيرت، هتفضلي ليكي مكانة خاصة في قلبي.<br>بمناسبة دخولنا علي السنه الجديده حابب اقولك كل سنه وانتي معايا في احزاني وافراحي ووقعتي وشدتي ربنا يديمنا لبعض ي شريكه حياتي🦩💍🫂</p></section>
+<section class="card" id="memories"><h2>📸 حكايتنا.. من أول يوم لحد النهارده ❤️</h2><p class="subtitle">كل صورة وكل فيديو حكاية وذكرى غالية علينا 🥹</p><div class="gallery"><button class="pic" type="button" onclick="zoom(this)"><img src="1000005162.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 1 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000005174.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 2 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000005712.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 3 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000005742.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 4 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000005779.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 5 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000005797.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000005816.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000005839.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 6 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000005841.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 7 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000005920.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000005952.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000006027.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 8 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000006067.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 9 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000006081.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000121686.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 10 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000121688.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000121694.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 11 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000121769.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000123220.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000123221.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000123225.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 12 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000123458.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 13 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000250252.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 14 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000253255.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 15 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000258213.webp" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 16 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000307579.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 17 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000307591.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 18 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000307592.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000307598.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 19 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000307604.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 20 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000307608.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 21 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000308089.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000308115.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 22 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000308122.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 23 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000308131.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000308146.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 24 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000308186.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000308203.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 25 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000308216.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 26 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000308295.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 27 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000308382.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000318075.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000321266.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 28 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000323424.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 29 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000323642.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 30 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000324289.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000324366.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324416.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 31 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324445.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 32 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324723.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 33 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324724.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 34 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324734.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 35 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000324831.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324843.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 36 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324856.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 37 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000324907.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 38 ❤️</span></button>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000381032.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000381672.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<figure class="memory"><video controls playsinline preload="metadata" style="width:100%;height:220px;object-fit:contain;background:#24151c;border-radius:13px"><source src="1000381713.mp4" type="video/mp4">المتصفح لا يدعم تشغيل الفيديو.</video><figcaption>فيديو من حكايتنا ❤️</figcaption></figure>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000381720.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 39 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000382756.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 40 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000382819.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 41 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000382823.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 42 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405858.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 43 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405859.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 44 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405860.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 45 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405861.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 46 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405862.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 47 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405863.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 48 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405864.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 49 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405865.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 50 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405866.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 51 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405867.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 52 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405868.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 53 ❤️</span></button>
+<button class="pic" type="button" onclick="zoom(this)"><img src="1000405869.jpg" alt="ذكرى من حكايتنا" loading="lazy"><span>ذكرى رقم 54 ❤️</span></button></div></section><footer>صُنع بكل الحب ❤️<br>يوسف &amp; منة<br>11 / 11 / 2024</footer></main>
+<div id="viewer" onclick="if(event.target===this)closeZoom()"><button onclick="closeZoom()">×</button><img id="big" alt="صورة مكبرة"></div>
+<script>
+function tick(){let s=Math.floor(Math.max(0,new Date()-new Date(2024,10,11))/1000);days.textContent=Math.floor(s/86400);hours.textContent=Math.floor(s%86400/3600);minutes.textContent=Math.floor(s%3600/60);seconds.textContent=s%60}
+tick();setInterval(tick,1000);
+function zoom(b){big.src=b.querySelector('img').src;viewer.classList.add('open')}
+function closeZoom(){viewer.classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeZoom()});
+</script></body></html>
