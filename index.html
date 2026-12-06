@@ -4,281 +4,293 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>حكايتنا | يوسف ❤️ منة</title>
-
 <style>
 *{box-sizing:border-box}
-
-body{
-margin:0;
-font-family:Tahoma,Arial,sans-serif;
-background:linear-gradient(135deg,#fff0f5,#ffe0eb,#fff5f7);
-color:#69364c;
-text-align:center;
-overflow-x:hidden;
-}
-
-main{
-max-width:650px;
-margin:auto;
-padding:25px 18px;
-}
-
-.heart{
-font-size:65px;
-margin-top:20px;
-        }
-
-@keyframes beat{
-50%{transform:scale(1.08)}
-}
-
-h1{
-color:#d6336c;
-font-size:36px;
-margin:15px 0;
-}
-
-.subtitle{
-font-size:18px;
-line-height:2;
-}
-
-.card{
-background:#ffffffd9;
-border-radius:25px;
-padding:25px 15px;
-margin:22px 0;
-box-shadow:0 8px 25px #d6336c20;
-border:1px solid #ffd0df;
-}
-
-h2{
-color:#d6336c;
-}
-
-.counter{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:12px;
-margin-top:20px;
-}
-
-.box{
-background:#fff0f5;
-padding:18px 5px;
-border-radius:18px;
-}
-
-.number{
-font-size:35px;
-font-weight:bold;
-color:#d6336c;
-}
-
-.label{
-font-size:15px;
-margin-top:8px;
-}
-
-.message{
-font-size:19px;
-line-height:2.2;
-}
-
-footer{
-padding:25px;
-font-size:14px;
-color:#b45b7e;
-}
-
-.floating{
-position:fixed;
-bottom:-30px;
-font-size:22px;
-animation:float 7s linear infinite;
-pointer-events:none;
-}
-
-@keyframes float{
-to{transform:translateY(-110vh) rotate(360deg);opacity:0}
-}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(135deg,#fff0f5,#ffe0eb,#fff5f7);color:#69364c;text-align:center;overflow-x:hidden}
+main{max-width:900px;margin:auto;padding:25px 18px}
+.heart{font-size:65px;margin-top:20px}
+h1{color:#d6336c;font-size:clamp(28px,6vw,36px);margin:15px 0}
+.subtitle{font-size:18px;line-height:2}
+.card{background:#ffffffd9;border-radius:25px;padding:25px 15px;margin:22px 0;box-shadow:0 8px 25px #d6336c20;border:1px solid #ffd0df}
+h2{color:#d6336c}
+.counter{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+.box{background:#fff0f5;padding:18px 5px;border-radius:18px}
+.number{font-size:35px;font-weight:bold;color:#d6336c}
+.label{font-size:15px;margin-top:8px}
+.message{font-size:19px;line-height:2.2}
+footer{padding:25px;font-size:14px;color:#b45b7e}
+.floating{position:fixed;bottom:-30px;font-size:22px;animation:float 7s linear infinite;pointer-events:none;z-index:0}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+#welcome{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#ffe0eb,#fff5f7);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+#welcome button{background:#d6336c;color:white;border:0;padding:16px 30px;border-radius:30px;font-size:19px;margin-top:20px;cursor:pointer}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:20px}
+.memory{margin:0;background:#fff0f5;padding:9px;border-radius:18px;box-shadow:0 4px 15px #ad3e6d20;overflow:hidden}
+.memory img,.memory video{display:block;width:100%;height:220px;object-fit:cover;border-radius:13px}
+.memory video{object-fit:contain;background:#24151c}
+.memory figcaption{padding:10px 4px 4px;color:#a04468;font-size:14px}
+#lightbox{display:none;position:fixed;inset:0;background:#160b12ed;z-index:10000;align-items:center;justify-content:center;padding:18px}
+#lightbox img{max-width:96vw;max-height:90vh;border-radius:14px;object-fit:contain}
+#lightbox button{position:absolute;top:14px;left:18px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:25px;color:#d6336c}
+@media(max-width:480px){main{padding:18px 12px}.memory img,.memory video{height:190px}.message{font-size:17px}}
 </style>
 </head>
-
 <body>
-        <div id="welcome" style="
-position:fixed;
-inset:0;
-z-index:9999;
-background:linear-gradient(135deg,#ffe0eb,#fff5f7);
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:20px;
-">
-
-<div style="font-size:65px;">🌹❤️🌹</div>
-
-<h1 style="color:#d6336c;">
-        عندي ليكي مفاجأة ي وردتييي❣️🌹
-</h1>
-
-<p style="color:#9c4666;font-size:19px;">
-في حكاية صغيرة نفسي أحكيلك عنها...
-حكايتنا إحنا الاتنين ❤️
-</p>
-
-<button onclick="document.getElementById('welcome').remove()"
-style="
-background:#d6336c;
-color:white;
-border:0;
-padding:16px 30px;
-border-radius:30px;
-font-size:19px;
-margin-top:20px;
-">
-افتحي المفاجأة ❤️
-</button>
-
-        </div>
+<div id="welcome">
+  <div style="font-size:65px">🌹❤️🌹</div>
+  <h1>عندي ليكي مفاجأة ي وردتييي❣️🌹</h1>
+  <p style="color:#9c4666;font-size:19px;line-height:1.9">في حكاية صغيرة نفسي أحكيلك عنها...<br>حكايتنا إحنا الاتنين ❤️</p>
+  <button onclick="document.getElementById('welcome').remove()">افتحي المفاجأة ❤️</button>
+</div>
 
 <main>
-        <img src="IMG-20261114-WA0496.jpg" alt="يوسف ومنة" style="width:100%; max-width:350px; border-radius:25px; margin:15px auto; display:block; box-shadow:0 5px 20px #ad3e6d55;">
-<div class="heart">🫂💎</div>
+  <img src="IMG-20261114-WA0496.jpg" alt="يوسف ومنة" style="width:100%;max-width:350px;border-radius:25px;margin:15px auto;display:block;box-shadow:0 5px 20px #ad3e6d55;">
+  <div class="heart">🫂💎</div>
+  <h1>يوسف &amp; منة</h1>
+  <p class="subtitle">من يوم 11 نوفمبر 2024 بدأت أجمل حكاية في حياتي.<br>حكاية اسمها إحنا الاتنين ❤️</p>
 
-<h1>يوسف & منة</h1>
+  <div class="card">
+    <h2>💕 عداد حبنا 💕</h2>
+    <p>بقالنا مع بعض من يوم 11/11/2024</p>
+    <div class="counter">
+      <div class="box"><div class="number" id="days">0</div><div class="label">يوم 📆</div></div>
+      <div class="box"><div class="number" id="hours">0</div><div class="label">ساعة 🕜</div></div>
+      <div class="box"><div class="number" id="minutes">0</div><div class="label">دقيقة ⏳</div></div>
+      <div class="box"><div class="number" id="seconds">0</div><div class="label">ثانية 🫂</div></div>
+    </div>
+  </div>
 
-<p class="subtitle">
-من يوم 11 نوفمبر 2024 بدأت أجمل حكاية في حياتي.
-<br>
-حكاية اسمها إحنا الاتنين ❤️
-</p>
+  <div class="card">
+    <h2>💌 رسالة من يوسف لمنة</h2>
+    <div class="message">منة، ❤️<br><br>
+      يمكن الكلام مش هيقدر يوصف مكانتك عندي،<br>بس أنا عايزك تعرفي إن وجودك في حياتي اجمل حاجه حصلتلي.<br><br>
+      كل يوم بيعدي بحبك أكتر من اليوم اللي قبله،<br>ونفسي نفضل سوا ونعيش أحلى حكاية.<br><br>
+      انتِ مش مجرد حبيب إنتِ نبض قلبي وكل ما املك.👑🧕🏻<br><br>
+      بحبك ي وردتي🌺🫂🦩<br><br>للأبد... أنا وإنتِ.
+    </div>
+  </div>
 
-<div class="card">
-<h2>💕 عداد حبنا 💕</h2>
+  <div class="card">
+    <h2>♾️ وعد مني ليكي</h2>
+    <p class="message">مهما الأيام عدت، ومهما الدنيا اتغيرت، هتفضلي ليكي مكانة خاصة في قلبي.<br>
+    بمناسبة دخولنا علي السنه الجديده حابب اقولك كل سنه وانتي معايا في احزاني وافراحي ووقعتي وشدتي ربنا يديمنا لبعض ي شريكه حياتي🦩💍🫂</p>
+  </div>
 
-<p>بقالنا مع بعض من يوم 11/11/2024</p>
+  <section class="card" id="memories">
+    <h2>📸 حكايتنا.. من أول يوم لحد النهارده ❤️</h2>
+    <p class="subtitle">كل صورة وكل فيديو حكاية وذكرى غالية علينا 🥹</p>
+    <div class="gallery-grid">
 
-<div class="counter">
+      <figure class="memory">
+        <img src="media/1000123458.jpg" alt="ذكرى رقم 1 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 1 ❤️</figcaption>
+      </figure>
 
-<div class="box">
-<div class="number" id="days">0</div>
-<div class="label">يوم 📆</div>
-</div>
+      <figure class="memory">
+        <img src="media/1000308122.jpg" alt="ذكرى رقم 2 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 2 ❤️</figcaption>
+      </figure>
 
-<div class="box">
-<div class="number" id="hours">0</div>
-<div class="label">ساعة 🕜</div>
-</div>
+      <figure class="memory">
+        <img src="media/1000308115.jpg" alt="ذكرى رقم 3 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 3 ❤️</figcaption>
+      </figure>
 
-<div class="box">
-<div class="number" id="minutes">0</div>
-<div class="label">دقيقة ⏳</div>
-</div>
+      <figure class="memory">
+        <img src="media/1000308295.jpg" alt="ذكرى رقم 4 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 4 ❤️</figcaption>
+      </figure>
 
-<div class="box">
-<div class="number" id="seconds">0</div>
-<div class="label">ثانية 🫂</div>
-</div>
+      <figure class="memory">
+        <img src="media/1000308216.jpg" alt="ذكرى رقم 5 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 5 ❤️</figcaption>
+      </figure>
 
-</div>
-</div>
+      <figure class="memory">
+        <img src="media/1000005172.jpg" alt="ذكرى رقم 6 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 6 ❤️</figcaption>
+      </figure>
 
-<div class="card">
-<h2>💌 رسالة من يوسف لمنة</h2>
+      <figure class="memory">
+        <img src="media/1000005169.jpg" alt="ذكرى رقم 7 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 7 ❤️</figcaption>
+      </figure>
 
-<div class="message">
-منة، ❤️
+      <figure class="memory">
+        <img src="media/1000005711.jpg" alt="ذكرى رقم 8 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 8 ❤️</figcaption>
+      </figure>
 
-<br>
+      <figure class="memory">
+        <img src="media/1000005841.jpg" alt="ذكرى رقم 9 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 9 ❤️</figcaption>
+      </figure>
 
-يمكن الكلام مش هيقدر يوصف مكانتك عندي،
-بس أنا عايزك تعرفي إن وجودك في حياتي
-اجمل حاجه حصلتلي.
+      <figure class="memory">
+        <img src="media/1000005885.jpg" alt="ذكرى رقم 10 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 10 ❤️</figcaption>
+      </figure>
 
-<br>
+      <figure class="memory">
+        <img src="media/1000006027.jpg" alt="ذكرى رقم 11 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 11 ❤️</figcaption>
+      </figure>
 
-كل يوم بيعدي بحبك أكتر من اليوم اللي قبله،
-ونفسي نفضل سوا ونعيش أحلى حكاية.
+      <figure class="memory">
+        <img src="media/1000006067.jpg" alt="ذكرى رقم 12 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 12 ❤️</figcaption>
+      </figure>
 
-<br>
+      <figure class="memory">
+        <img src="media/1000251967.jpg" alt="ذكرى رقم 13 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 13 ❤️</figcaption>
+      </figure>
 
-انتِ مش مجرد حبيب 
- إنتِ نبض قلبي وكل ما املك.👑🧕🏻
+      <figure class="memory">
+        <img src="media/1000253255.jpg" alt="ذكرى رقم 14 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 14 ❤️</figcaption>
+      </figure>
 
-<br>
-        
-بحبك ي وردتي🌺🫂🦩
+      <figure class="memory">
+        <img src="media/1000405863.jpg" alt="ذكرى رقم 15 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 15 ❤️</figcaption>
+      </figure>
 
-<br>
+      <figure class="memory">
+        <img src="media/1000405859.jpg" alt="ذكرى رقم 16 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 16 ❤️</figcaption>
+      </figure>
 
-للأبد... أنا وإنتِ.
-</div>
-</div>
+      <figure class="memory">
+        <img src="media/1000405862.jpg" alt="ذكرى رقم 17 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 17 ❤️</figcaption>
+      </figure>
 
-<div class="card">
-<h2>♾️ وعد مني ليكي</h2>
-<p class="message">
-مهما الأيام عدت، ومهما الدنيا اتغيرت،
-هتفضلي ليكي مكانة خاصة في قلبي.
-<br>
-بمناسبة دخولنا علي السنه الجديده حابب اقولك كل سنه وانتي معايا في احزاني وافراحي ووقعتي وشدتي ربنا يديمنا لبعض ي شريكه حياتي🦩💍🫂
-</p>
-</div>
+      <figure class="memory">
+        <img src="media/1000405864.jpg" alt="ذكرى رقم 18 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 18 ❤️</figcaption>
+      </figure>
 
-<footer>
-صُنع بكل الحب ❤️
-<br>
-يوسف & منة
-<br>
-11 / 11 / 2024
-</footer>
+      <figure class="memory">
+        <img src="media/1000405867.jpg" alt="ذكرى رقم 19 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 19 ❤️</figcaption>
+      </figure>
 
+      <figure class="memory">
+        <img src="media/1000405866.jpg" alt="ذكرى رقم 20 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 20 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory">
+        <img src="media/1000405865.jpg" alt="ذكرى رقم 21 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 21 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory">
+        <img src="media/1000405860.jpg" alt="ذكرى رقم 22 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 22 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory">
+        <img src="media/1000405861.jpg" alt="ذكرى رقم 23 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 23 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory">
+        <img src="media/1000405858.jpg" alt="ذكرى رقم 24 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 24 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory">
+        <img src="media/1000405868.jpg" alt="ذكرى رقم 25 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 25 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory">
+        <img src="media/1000405869.jpg" alt="ذكرى رقم 26 من حكايتنا" loading="lazy" onclick="openLightbox(this.src)">
+        <figcaption>ذكرى رقم 26 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory video-card">
+        <video controls playsinline preload="metadata">
+          <source src="media/1000123481.mp4" type="video/mp4">
+          المتصفح لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption>ذكرى رقم 15 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory video-card">
+        <video controls playsinline preload="metadata">
+          <source src="media/1000308089.mp4" type="video/mp4">
+          المتصفح لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption>ذكرى رقم 16 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory video-card">
+        <video controls playsinline preload="metadata">
+          <source src="media/1000308131.mp4" type="video/mp4">
+          المتصفح لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption>ذكرى رقم 17 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory video-card">
+        <video controls playsinline preload="metadata">
+          <source src="media/1000308186.mp4" type="video/mp4">
+          المتصفح لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption>ذكرى رقم 18 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory video-card">
+        <video controls playsinline preload="metadata">
+          <source src="media/1000005952.mp4" type="video/mp4">
+          المتصفح لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption>ذكرى رقم 19 ❤️</figcaption>
+      </figure>
+
+      <figure class="memory video-card">
+        <video controls playsinline preload="metadata">
+          <source src="media/1000006081.mp4" type="video/mp4">
+          المتصفح لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption>ذكرى رقم 20 ❤️</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer>صُنع بكل الحب ❤️<br>يوسف &amp; منة<br>11 / 11 / 2024</footer>
 </main>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <button aria-label="إغلاق" onclick="closeLightbox()">×</button>
+  <img id="lightbox-image" alt="صورة مكبرة">
+</div>
 
 <script>
 function updateCounter(){
-
-const start = new Date(2024,10,11,0,0,0);
-const now = new Date();
-
-let diff = now - start;
-
-if(diff < 0) diff = 0;
-
-const seconds = Math.floor(diff/1000);
-
-document.getElementById("days").textContent =
-Math.floor(seconds/86400);
-
-document.getElementById("hours").textContent =
-Math.floor((seconds%86400)/3600);
-
-document.getElementById("minutes").textContent =
-Math.floor((seconds%3600)/60);
-
-document.getElementById("seconds").textContent =
-seconds%60;
+  const start=new Date(2024,10,11,0,0,0), now=new Date();
+  let diff=Math.max(0,now-start), seconds=Math.floor(diff/1000);
+  document.getElementById("days").textContent=Math.floor(seconds/86400);
+  document.getElementById("hours").textContent=Math.floor((seconds%86400)/3600);
+  document.getElementById("minutes").textContent=Math.floor((seconds%3600)/60);
+  document.getElementById("seconds").textContent=seconds%60;
 }
-
-updateCounter();
-setInterval(updateCounter,1000);
-
+updateCounter(); setInterval(updateCounter,1000);
 function createHeart(){
-const heart=document.createElement("div");
-heart.className="floating";
-heart.textContent=["🏡","❣️","💗","🌸"][Math.floor(Math.random()*4)];
-heart.style.left=Math.random()*100+"%";
-heart.style.animationDuration=(5+Math.random()*5)+"s";
-document.body.appendChild(heart);
-setTimeout(()=>heart.remove(),10000);
+  const heart=document.createElement("div"); heart.className="floating";
+  heart.textContent=["🏡","❣️","💗","🌸"][Math.floor(Math.random()*4)];
+  heart.style.left=Math.random()*100+"%";
+  heart.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(heart); setTimeout(()=>heart.remove(),10000);
 }
-
-setInterval(createHeart,700);
+setInterval(createHeart,1200);
+function openLightbox(src){
+  document.getElementById("lightbox-image").src=src;
+  document.getElementById("lightbox").style.display="flex";
+}
+function closeLightbox(){document.getElementById("lightbox").style.display="none";}
 </script>
-
 </body>
-  </html>
+</html>
