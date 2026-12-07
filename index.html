@@ -291,6 +291,57 @@ function openLightbox(src){
   document.getElementById("lightbox").style.display="flex";
 }
 function closeLightbox(){document.getElementById("lightbox").style.display="none";}
+async function loadMemories() {
+  const grid = document.querySelector(".gallery-grid");
+  const api = "https://api.github.com/repos/yossefnabil/-youssef-menna-love/contents/media?ref=main";
+
+  try {
+    const response = await fetch(api);
+    if (!response.ok) throw new Error("تعذر تحميل الملفات");
+
+    const files = await response.json();
+
+    const memories = files
+      .filter(file => file.type === "file" &&
+        /\.(jpg|jpeg|png|webp|gif|mp4|mov)$/i.test(file.name))
+      .sort((a, b) => a.name.localeCompare(b.name, undefined, {numeric:true}));
+
+    grid.innerHTML = "";
+
+    memories.forEach((file, index) => {
+      const card = document.createElement("figure");
+      card.className = "memory";
+
+      if (/\.(mp4|mov)$/i.test(file.name)) {
+        const video = document.createElement("video");
+        video.src = file.download_url;
+        video.controls = true;
+        video.playsInline = true;
+        video.preload = "metadata";
+        card.appendChild(video);
+      } else {
+        const img = document.createElement("img");
+        img.src = file.download_url;
+        img.loading = "lazy";
+        img.alt = "ذكرى من حكايتنا";
+        img.onclick = () => openLightbox(img.src);
+        card.appendChild(img);
+      }
+
+      const caption = document.createElement("figcaption");
+      caption.textContent = "ذكرى رقم " + (index + 1) + " ❤️";
+      card.appendChild(caption);
+
+      grid.appendChild(card);
+    });
+
+  } catch (error) {
+    console.error(error);
+    grid.innerHTML = "<p>حصلت مشكلة في تحميل الذكريات، حاول تحديث الصفحة.</p>";
+  }
+}
+
+loadMemories();
 </script>
 </body>
 </html>
