@@ -365,5 +365,45 @@ async function loadMemories() {
 
 loadMemories();
 </script>
+<style>
+.snowflake{
+position:fixed;
+top:-20px;
+color:white;
+font-size:20px;
+z-index:9999;
+pointer-events:none;
+animation:snowfall linear infinite;
+}
+
+@keyframes snowfall{
+to{
+transform:translateY(110vh);
+}
+}
+</style>
+
+<script>
+for(let i=0;i<50;i++){
+let snow=document.createElement("div");
+snow.className="snowflake";
+snow.innerHTML="❄";
+snow.style.left=Math.random()*100+"vw";
+snow.style.animationDuration=(5+Math.random()*10)+"s";
+snow.style.animationDelay=Math.random()*5+"s";
+snow.style.fontSize=(10+Math.random()*20)+"px";
+document.body.appendChild(snow);
+}
+</script>
+ <div style="position:fixed;top:15px;left:15px;font-size:55px;z-index:10;pointer-events:none;animation:treeGlow 2s infinite alternate;">
+🎄
+</div>
+
+<style>
+@keyframes treeGlow{
+from{filter:drop-shadow(0 0 5px gold);}
+to{filter:drop-shadow(0 0 20px gold);}
+}
+</style> 
 </body>
 </html>
