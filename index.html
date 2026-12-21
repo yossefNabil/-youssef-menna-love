@@ -406,5 +406,27 @@ from{filter:drop-shadow(0 0 5px gold);}
 to{filter:drop-shadow(0 0 20px gold);}
 }
 </style> 
+<div class="christmas-lights">
+  🎄 🔴 ✨ 🟡 🎄 🟢 ✨ 🔴 🟡 🎄
+</div>
+
+<style>
+.christmas-lights{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+font-size:25px;
+letter-spacing:8px;
+z-index:5;
+pointer-events:none;
+animation:lightsGlow 1s infinite alternate;
+}
+
+@keyframes lightsGlow{
+from{filter:brightness(0.7);}
+to{filter:brightness(1.8) drop-shadow(0 0 10px gold);}
+}
+</style>
 </body>
 </html>
