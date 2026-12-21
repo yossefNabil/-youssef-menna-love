@@ -293,21 +293,27 @@ footer{padding:25px;font-size:14px;color:#b45b7e}
 
 <script>
 function updateCounter(){
-  const start=new Date(2024,10,11,0,0,0), now=new Date();
-  let diff=Math.max(0,now-start), seconds=Math.floor(diff/1000);
-  document.getElementById("days").textContent=Math.floor(seconds/86400);
-  document.getElementById("hours").textContent=Math.floor((seconds%86400)/3600);
-  document.getElementById("minutes").textContent=Math.floor((seconds%3600)/60);
-  document.getElementById("seconds").textContent=seconds%60;
+  const start = new Date(2024,10,11,0,0,0);
+  const now = new Date();
+
+  let diff = Math.max(0, now - start);
+  let seconds = Math.floor(diff / 1000);
+
+  document.getElementById("days").textContent =
+    Math.floor(seconds / 86400);
+
+  document.getElementById("hours").textContent =
+    Math.floor((seconds % 86400) / 3600);
+
+  document.getElementById("minutes").textContent =
+    Math.floor((seconds % 3600) / 60);
+
+  document.getElementById("seconds").textContent =
+    seconds % 60;
 }
-updateCounter(); setInterval(updateCounter,1000);
-function createHeart(){
-  const heart=document.createElement("div"); heart.className="floating";
-  heart.textContent=["🏡","❣️","💗","🌸"][Math.floor(Math.random()*4)];
-  heart.style.left=Math.random()*100+"%";
-  heart.style.animationDuration=(5+Math.random()*5)+"s";
-  document.body.appendChild(heart); setTimeout(()=>heart.remove(),10000);
-}
+
+updateCounter();
+setInterval(updateCounter, 1000);
 setInterval(createHeart,1200);
 function openLightbox(src){
   document.getElementById("lightbox-image").src=src;
